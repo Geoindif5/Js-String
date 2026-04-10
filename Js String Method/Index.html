@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Js Script String Method</title>
+</head>
+<body>
+    <h2>Js Script String() method</h2>
+    <p>The Js String() method converts a value to a string</p>
+
+    <p id="num_result"></p>
+    <p id="string_result"></p>
+
+    <script>
+        var x = 70;
+        var y = 90;
+        document.getElementById("num_result").innerHTML= x + y;
+        document.getElementById("string_result").innerHTML = String(x) + String(y);
+
+        let text = "I like cats";
+        let result1 = text.replace("cats", "dogs");
+        document.write("The replaced string is :" + result1 + "<br>");
+
+        let text1 = ("I love cats. Cats are very easy to love.Cats are very popular.")
+        let result2 = text1.search("Cats");
+        document.write("The index of the first match is :" + result2 + "<br>");
+    </script>
+</body>
+</html>
